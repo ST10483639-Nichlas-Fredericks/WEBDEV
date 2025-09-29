@@ -105,3 +105,13 @@ WooCommerce. (2025). Documentation: Setting up Local Pickup. Retrieved from http
 
 Google. (2025). PageSpeed Insights. Retrieved from https://pagespeed.web.dev/
 
+
+PART 2
+
+For part 2 i set the base layout for the website as well as for the fonts,  used relative units, such as, "rem", "em" and "%".
+
+IMAGES OF DIFFERENT DEVICES (SCREEN SIZES)
+
+![alt text](<Screenshot 2025-09-29 222359.png>)
+![alt text](<Screenshot 2025-09-29 222418.png>)
+
